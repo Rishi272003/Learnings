@@ -24,7 +24,7 @@ Parallelism       Simultaneous Execution    Executing multiple distinct computat
                                              the exact same physical millisecond.            onions at the exact same instant.
                                              Requires multiple CPU cores or hardware.      
 """
-# Uncomment/Read the snippet and do it by yourself
+# Uncomment/Read the snippet and do it by yourselffjisjflkdsjfldksjfldsfjdslkfj
 
 # def synchronous_task():
 #     user_input = input("This function does something and wait for I/O:")
